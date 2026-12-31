@@ -1,5 +1,5 @@
 'use strict';
-// Code links for ReCode and the Linux driver are left out while those repositories are private.
+// `repo` is a private GitHub repository. The page links it and says that visitors need to ask for access.
 // Everything the pages say lives here. Add a project by adding an entry; the tile, menu link and page follow.
 const WORK = [
   {
@@ -68,7 +68,7 @@ const WORK = [
     notes: [
       ['Three squads, one data format', 'The spec, the pipeline and the app each described the data slightly differently. I listed where they disagreed and set conditions for fixing it before we locked the format.'],
     ],
-    stack: 'Next.js, TypeScript, Python, FastAPI, pytest, GitHub Actions, DigitalOcean', links: [['Use the live site', 'https://horus.teamup.org/']],
+    stack: 'Next.js, TypeScript, Python, FastAPI, pytest, GitHub Actions, DigitalOcean', links: [['Use the live site', 'https://horus.teamup.org/']], repo: 'teamup-org/HORUS',
   },
   {
     id: 'recode', nav: 'ReCode', title: 'ReCode', group: 'Chrome extension', tile: 'Practice without seeing old answers',
@@ -91,7 +91,7 @@ const WORK = [
       ['Two sites, two editors', 'LeetCode exposes its editor to the page and NeetCode doesn’t. On NeetCode the extension works through simulated copy and paste, without touching your real clipboard.'],
     ],
     stack: 'JavaScript, Chrome Manifest V3, Monaco editor API',
-    links: [['Add it to Chrome', 'https://chromewebstore.google.com/detail/recode-%E2%80%93-hide-previous-so/hehmganikngkojimhbiffchjdkkiohhi']],
+    links: [['Add it to Chrome', 'https://chromewebstore.google.com/detail/recode-%E2%80%93-hide-previous-so/hehmganikngkojimhbiffchjdkkiohhi']], repo: 'dongvo1/recode',
   },
   {
     id: 'driver', nav: 'Linux Driver', title: 'Linux Multiplier Driver', group: 'Systems project', tile: 'A kernel driver, stress-tested',
@@ -114,7 +114,7 @@ const WORK = [
       ['Two backends, one path', 'Simulated registers and memory-mapped ones run the same steps, so the simulator exercises what a real device would see.'],
       ['Known limits', 'It hasn’t been tried on a physical board. The register layout is an assumption, because there was no datasheet to follow.'],
     ],
-    stack: 'C, Linux 6.8, ARMv7, QEMU, GitHub Actions', links: [],
+    stack: 'C, Linux 6.8, ARMv7, QEMU, GitHub Actions', links: [], repo: 'dongvo1/linux-multiplier-driver',
   },
   {
     id: 'sharetea', nav: 'ShareTea', title: 'ShareTea point of sale', group: 'Course project', tile: 'Ordering for a bubble tea shop',

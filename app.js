@@ -54,7 +54,7 @@
           <h1 tabindex="-1">${w.title}</h1>
           <p class="lead">${esc(w.lead)}</p>
         </div>
-        ${w.links.length ? `<p class="acts-out">${w.links.map((l, n) => `<a class="btn${n ? ' ghost' : ''}" href="${l[1]}">${l[0]}</a>`).join('')}</p>` : ''}
+        ${w.links.length || w.repo ? `<div class="out"><p class="acts-out">${w.links.map(l => `<a class="btn" href="${l[1]}">${l[0]}</a>`).join('')}${w.repo ? `<a class="btn ghost" href="https://github.com/${w.repo}">Code on GitHub</a>` : ''}</p>${w.repo ? `<p class="ask">Private repo. <a href="mailto:${MAIL}?subject=${encodeURIComponent(w.title + ' code')}">Ask me for a walkthrough</a></p>` : ''}</div>` : ''}
       </div>
       <div class="body">
         <div class="demo ${w.id}">${demo(w)}</div>
